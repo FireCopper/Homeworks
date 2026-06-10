@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Raphael Lidome — Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f9f9f9;
+      color: #222;
+    }
+
+    /*headers*/
+    header {
+      background: #1a1a2e;
+      color: rgb(238, 14, 14);
+      text-align: center;
+      padding: 60px 20px;
+    }
+    header h1 { font-size: 2.2rem; margin-bottom: 10px; }
+    header p  { color: #4cb5e6; font-size: 1rem; max-width: 500px; margin: 0 auto; }
+
+    /*navigations*/
+    nav {
+      background: #16213e;
+      display: flex;
+      justify-content: center;
+      gap: 32px;
+      padding: 14px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav a {
+      color: #ccc;
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: color .2s;
+    }
+    nav a:hover { color: rgb(171, 8, 247); }
+
+    /*different sections*/
+    section {
+      max-width: 800px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+    section h2 {
+      font-size: 1.4rem;
+      margin-bottom: 24px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #1a1a2e;
+    }
+
+    /*about (a propos)*/
+    .about-box {
+      background: white;
+      border-radius: 10px;
+      padding: 28px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    .about-box p { color: #000000; line-height: 1.7; }
+
+    /*projects (projet) */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 22px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    }
+    .card h3 { font-size: 1rem; margin-bottom: 8px; }
+    .card p  { color: #000000; font-size: 0.88rem; line-height: 1.6; margin-bottom: 14px; }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-weight: 600;
+    }
+    .tag-fait     { background: #d1fae5; color: #065f46; }
+    .tag-encours  { background: #fef3c7; color: #92400e; }
+    .tag-envisage { background: #dbeafe; color: #1e40af; }
+
+    /*contacts*/
+    .contact-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+    .contact-list li {
+      background: white;
+      border-radius: 10px;
+      padding: 16px 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    .contact-list a { color: #1a1a2e; text-decoration: none; font-weight: 500; }
+    .contact-list a:hover { text-decoration: underline; }
+    .contact-list span { color: #999; font-size: 0.85rem; margin-right: 8px; }
+
+    /*foot(er) :)*/
+    footer {
+      text-align: center;
+      padding: 32px;
+      color: #aaa;
+      font-size: 0.85rem;
+    }
+
+    /*responsive*/
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.6rem; }
+      .projects-grid { grid-template-columns: 1fr; }
+      nav { gap: 18px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Raphael Miguel Lidome</h1>
+  <p>Etudiant à Satom IT</p>
+</header>
+
+<nav>
+  <a href="#about">A propos</a>
+  <a href="#projects">Projets</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>A propos</h2>
+  <div class="about-box">
+    <p>Mon nom est Raphael Lidome, je suis en formation à SATOM IT en voulant me spécialiser en cybersécurité. J'apprends plusieurs languages dont l'HTML, CSS, C#, JavaScript et Python. Mon objectif est d'apprendre le plus que je peux pour mon futur.</p>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projets</h2>
+  <div class="projects-grid">
+
+    <div class="card">
+      <h3>Pokedex National</h3>
+      <p>Categorisation des pokemons filtrer par leur type et génération dont ils ont étés introduit</p>
+      <span class="tag tag-fait">Fait</span>
+    </div>
+
+    <div class="card">
+      <h3>Sorts de Wizard101</h3>
+      <p>Categorisation des sorts du jeu via le site officiel de wizard101</p>
+      <span class="tag tag-fait">Fait</span>
+    </div>
+
+    <div class="card">
+      <h3>Guide de classement Genshin Impact</h3>
+      <p>Gestionnaire des artifacts pour arriver dans le top 1% globale</p>
+      <span class="tag tag-encours">En cours</span>
+    </div>
+
+    <div class="card">
+      <h3>Securisation de données personnel</h3>
+      <p>Création d'une vault personnel sur l'ordinateur pour gérer les mots de passe</p>
+      <span class="tag tag-envisage">Envisagé</span>
+    </div>
+
+    <div class="card">
+      <h3>Fonctionnement des dialogues NPC</h3>
+      <p>Insertion des dialogues aléatoire générer par IA a des NPCs</p>
+      <span class=""tag tag-envisage">Envisagé</span>
+    </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <ul class="contact-list">
+    <li><span>Email</span> <a href="mailto:rlidome@gmail.com">rlidome@gmail.com</a></li>
+    <li><span>GitHub</span> <a href="https://github.com/FireCopper/Homework.git" target="_blank">github.com/FireCopper/Homework.git</a></li>
+    <li><span>LinkedIn</span> <a href="https://www.linkedin.com/feed/" target="_blank">linkedin.com/in/raphaellidome</a></li>
+  </ul>
+</section>
+
+<footer>
+  © 2026 raphael lidome
+</footer>
+
+</body>
+</html>
